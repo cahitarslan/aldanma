@@ -1,0 +1,24 @@
+# Aldanma
+
+> Türkiye için ücretsiz ve açık kaynak dolandırıcılık kontrol aracı. Şüphelenilen telefon numarası, IBAN, link, ilan ya da SMS/WhatsApp mesajı tek kutuya yapıştırılır; topluluk ihbarları, USOM'un zararlı bağlantı listesi, alan adının yaşı ve 21 dolandırıcılık türünü tanıyan açık kural setiyle risk gösterilir. Slogan: "Tıklamadan önce bir bak."
+
+## Nasıl çalışır
+- Girdi kendiliğinden tanınır: telefon numarası, IBAN, link ya da düz metin. Metnin içindeki her numara, IBAN ve link ayrıca kontrol edilir.
+- Topluluk ihbarları: dolandırılan kişiler numarayı, IBAN'ı ve siteyi ihbar eder. Aynı ihbarda geçen kayıtlar birbirine bağlanır. Az sayıda ağdan gelen ihbarlar tek başına "yüksek risk" sonucu vermez.
+- Resmî liste: USOM'un (Ulusal Siber Olaylara Müdahale Merkezi) yayımladığı zararlı bağlantı listesi düzenli olarak içeri alınır.
+- Alan adı yaşı RDAP üzerinden okunur; sahte sitelerin çoğu birkaç günlüktür.
+- Kural seti 21 dolandırıcılık türünü tanır (sahte icra ve ceza bildirimi, kargo, e-Devlet, HGS/köprü otoyol, kapora, sahte iş ilanı, "anne telefonum bozuldu" vb.) ve resmî doğrulama yolunu gösterir.
+- Üç sonuç vardır: yüksek risk, şüpheli, bilinen belirti yok. Araç hiçbir şeye "güvenli" demez.
+
+## Gizlilik
+- Yapıştırılan mesaj tarayıcıda incelenir; sunucuya yalnızca içindeki numara, IBAN ve linkler sorgu için gider. Metin cihazdan çıkmaz.
+- İhbar edilen numara ve IBAN'lar yalnızca gizli anahtarlı özet ve maskeli hâl olarak saklanır. Tek tek ihbarlar yayımlanmaz, yalnızca sayılar gösterilir.
+- Resmî alan adları ve kısa numaralar ihbar edilemez; kaydın sahibi itiraz edebilir.
+
+## Bağlantılar
+- [Aldanma](https://aldanma.cahitarslan.com/): kontrol aracı (Türkçe, üyelik yok, ücretsiz).
+- [Kaynak kod](https://github.com/cahitarslan/aldanma): C#, .NET 10, ASP.NET Core, PostgreSQL ve JavaScript. MIT lisanslı.
+- [USOM zararlı adres listesi üzerine ölçüm](https://cahitarslan.com/blog/usom-zararli-adres-listesi/): listedeki 489 bin adresin sayımı.
+
+## Geliştiren
+Cahit Arslan, Ankara: https://cahitarslan.com/
